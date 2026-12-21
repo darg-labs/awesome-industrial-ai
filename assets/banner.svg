@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="t d">
+<title id="t">awesome-industrial-ai</title><desc id="d">awesome-industrial-ai: Open AI tools for factories, process plants and machines. Parts ride a conveyor past an inspection camera, a defective part is diverted, and a vibration trace shows a spike.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.55" stop-color="#111a33"/><stop offset="1" stop-color="#1a1530"/></linearGradient>
+<radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffb547" stop-opacity="0.9"/><stop offset="1" stop-color="#ffb547" stop-opacity="0"/></radialGradient>
+<radialGradient id="glowT" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7fe0d0" stop-opacity="0.9"/><stop offset="1" stop-color="#7fe0d0" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#2a3a66" stroke-width="0.6" opacity="0.5"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.5" stop-color="#000"/><stop offset="0.66" stop-color="#fff"/></linearGradient>
+<mask id="floormask"><rect width="1280" height="360" fill="url(#fade)"/></mask>
+<linearGradient id="lgbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#121b36"/><stop offset="1" stop-color="#1a1530"/></linearGradient>
+<linearGradient id="lgam" x1="0" x2="0" y1="70" y2="150" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffd590"/><stop offset="1" stop-color="#ff9a2a"/></linearGradient>
+<linearGradient id="lgtl" x1="0" x2="0" y1="96" y2="412" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a8f0e4"/><stop offset="1" stop-color="#5cc9b8"/></linearGradient>
+<style>
+.title{font:700 52px "Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#f4efe6;letter-spacing:-1px}
+.kick{font:600 28px "Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#9a93b5;letter-spacing:-0.5px}
+.sub{font:500 21px "Inter","Segoe UI","Helvetica Neue",Arial,sans-serif;fill:#c9c3d9}
+.def{font:italic 400 17px Georgia,"Times New Roman",serif;fill:#9a93b5}
+.tag{font:600 13px "JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;fill:#7fe0d0;letter-spacing:2px}
+.mark{font:700 13px "JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;fill:#f4efe6;letter-spacing:3px}
+.shelf{fill:#1d2a4f;stroke:#3b4f85;stroke-width:1}
+.station{fill:#2b2146;stroke:#b48ead;stroke-width:1.2}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:.95}}
+@keyframes blink{0%,100%{opacity:.15}50%{opacity:.85}}
+@keyframes sway{0%,100%{transform:rotate(var(--a0))}50%{transform:rotate(var(--a1))}}
+.pulse{animation:pulse 3s ease-in-out infinite}
+.blink{animation:blink 2.6s ease-in-out infinite}
+.sway{animation:sway 7s ease-in-out infinite;transform-origin:0 0}
+.s{display:none}
+@media (prefers-reduced-motion: reduce){.m{display:none}.s{display:inline}*{animation:none!important}}
+</style>
+</defs>
+<rect width="1280" height="360" fill="url(#bg)"/>
+<g fill="none" stroke="#b48ead" stroke-width="0.8"><polyline points="0,300.0 20,308.4 40,315.5 60,320.4 80,322.5 100,321.9 120,319.1 140,315.2 160,311.0 180,307.8 200,306.0 220,305.9 240,307.0 260,308.6 280,309.7 300,309.5 320,307.2 340,302.7 360,296.3 380,289.0 400,281.8 420,276.0 440,272.6 460,272.3 480,274.9 500,280.1 520,286.8 540,293.9 560,300.1 580,304.6 600,307.0 620,307.5 640,306.6 660,305.2 680,304.3" opacity="0.050"/>
+<polyline points="0,282.8 20,280.1 40,275.1 60,269.1 80,263.0 100,258.1 120,254.9 140,253.7 160,253.9 180,255.0 200,255.9 220,255.8 240,254.0 260,250.3 280,245.2 300,239.5 320,234.3 340,230.7 360,229.6 380,231.6 400,236.4 420,243.4 440,251.5 460,259.5 480,266.3 500,270.8 520,272.8 540,272.5 560,270.5 580,267.8 600,265.4 620,264.1 640,264.4 660,266.1 680,268.7" opacity="0.074"/>
+<polyline points="0,210.5 20,204.7 40,201.1 60,199.8 80,200.4 100,202.1 120,204.0 140,205.0 160,204.6 180,202.6 200,199.4 220,195.7 240,192.6 260,191.1 280,192.0 300,195.7 320,201.8 340,209.7 360,218.2 380,226.0 400,232.0 420,235.4 440,235.9 460,233.8 480,229.9 500,225.2 520,220.9 540,217.7 560,216.3 580,216.4 600,217.5 620,218.8 640,219.4 660,218.3 680,215.1" opacity="0.098"/>
+<polyline points="0,149.5 20,152.9 40,156.5 60,159.3 80,160.8 100,160.7 120,159.3 140,157.4 160,155.8 180,155.7 200,157.7 220,162.0 240,168.3 260,175.9 280,183.6 300,190.1 320,194.3 340,195.7 360,194.0 380,189.6 400,183.6 420,176.9 440,170.9 460,166.4 480,163.8 500,163.2 520,163.9 540,165.1 560,165.9 580,165.3 600,163.0 620,159.1 640,154.1 660,148.9 680,144.8" opacity="0.122"/>
+<polyline points="0,122.5 20,123.8 40,123.5 60,122.5 80,121.5 100,121.6 120,123.5 140,127.3 160,132.6 180,138.8 200,144.7 220,149.2 240,151.2 260,150.2 280,146.2 300,139.8 320,132.1 340,124.1 360,117.3 380,112.3 400,109.8 420,109.6 440,111.1 460,113.3 480,115.3 500,116.3 520,115.7 540,113.6 560,110.5 580,107.4 600,105.3 620,105.2 640,107.5 660,112.5 680,119.6" opacity="0.146"/></g>
+<rect width="1280" height="360" fill="url(#grid)" mask="url(#floormask)"/>
+<g transform="translate(64,29) scale(0.08594)">
+<rect width="512" height="512" rx="112" fill="url(#lgbg)"/>
+<circle cx="98" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="98" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="156" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="214" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="272" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="330" cy="388" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="98" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="156" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="214" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="272" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="330" r="6" fill="#3b4f85" opacity="0.8"/><circle cx="388" cy="388" r="6" fill="#3b4f85" opacity="0.8"/>
+<path d="M342 120 V334 A54 54 0 0 1 288 388 H224 A54 54 0 0 1 170 334 V298 A54 54 0 0 1 224 244 H342" fill="none" stroke="url(#lgtl)" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="110" r="40" fill="#0b1020"/>
+<circle cx="342" cy="110" r="31" fill="url(#lgam)"/>
+</g>
+<text class="mark" x="120" y="56">DARG LABS</text>
+<circle cx="240" cy="51" r="3" fill="#3b4f85"/><circle cx="254" cy="51" r="3" fill="#3b4f85"/><circle cx="268" cy="51" r="3" fill="#3b4f85"/><circle cx="282" cy="51" r="3" fill="#3b4f85"/><circle cx="296" cy="51" r="4.5" fill="#ffb547"/><circle cx="310" cy="51" r="3" fill="#3b4f85"/><circle cx="324" cy="51" r="3" fill="#3b4f85"/>
+<text class="tag" x="64" y="122">AWESOME LIST · INSPECTION · MAINTENANCE · PROCESS CONTROL</text>
+<text class="kick" x="62" y="166">awesome-</text>
+<text class="title" x="60" y="220">industrial-ai</text>
+<text class="sub" x="64" y="262">Open AI tools for factories, process plants and machines</text>
+<text class="def" x="64" y="308">One of seven open lists in the Darg Labs physical-AI corpus.</text>
+<rect x="812" y="238" width="430" height="16" rx="8" fill="#141f3d" stroke="#3b4f85" stroke-width="1.2"/>
+<circle cx="826" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="854" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="882" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="910" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="938" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="966" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="994" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1022" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1050" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1078" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1106" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1134" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1162" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1190" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<circle cx="1218" cy="246" r="4.5" fill="none" stroke="#3b4f85" stroke-width="1"/>
+<rect x="826" y="146" width="64" height="72" rx="5" class="shelf"/>
+<rect x="842" y="162" width="32" height="14" rx="2" fill="#2b2146" stroke="#b48ead" stroke-width="0.8"/>
+<circle cx="858" cy="198" r="4" fill="#b48ead" class="pulse"/>
+<g class="m"><rect x="845" y="218" width="26" height="8" rx="2" fill="#c9c3d9" opacity="0.7"><animate attributeName="y" dur="2.4s" repeatCount="indefinite" values="216;228;216"/></rect></g>
+<g class="s"><rect x="845" y="216" width="26" height="8" rx="2" fill="#c9c3d9" opacity="0.7"/></g>
+<line x1="1040" y1="70" x2="1040" y2="112" stroke="#3b4f85" stroke-width="2"/>
+<rect x="1018" y="112" width="44" height="26" rx="5" fill="#1d2a4f" stroke="#7fe0d0" stroke-width="1.5"/>
+<circle cx="1040" cy="138" r="7" fill="#0b1020" stroke="#7fe0d0" stroke-width="1.5"/>
+<path d="M1034,144 L1006,236 L1074,236 L1046,144 Z" fill="#7fe0d0" opacity="0.12" class="pulse"/>
+<text x="1070" y="128" class="tag" style="font-size:10px;letter-spacing:1px;fill:#9a93b5">INSPECT</text>
+<g class="m"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/><animateMotion dur="15s" repeatCount="indefinite" begin="-0.00s" path="M820,229 L1250,229"/></g><g class="s" transform="translate(900,229)"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/></g>
+<g class="m"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/><animateMotion dur="15s" repeatCount="indefinite" begin="-3.00s" path="M820,229 L1250,229"/></g><g class="s" transform="translate(970,229)"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/></g>
+<g class="m"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/><animateMotion dur="15s" repeatCount="indefinite" begin="-6.00s" path="M820,229 L1250,229"/></g><g class="s" transform="translate(1040,229)"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/></g>
+<g class="m"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/><animateMotion dur="15s" repeatCount="indefinite" begin="-9.00s" path="M820,229 L1250,229"/></g><g class="s" transform="translate(1110,229)"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/></g>
+<g class="m"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/><animateMotion dur="15s" repeatCount="indefinite" begin="-12.00s" path="M820,229 L1250,229"/></g><g class="s" transform="translate(1180,229)"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#c9c3d9" opacity="0.85"/></g>
+<path d="M1090,256 C1110,268 1126,288 1136,318" fill="none" stroke="#3b4f85" stroke-width="1.5"/>
+<g class="m"><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#1d2a4f" stroke="#ff9a2a" stroke-width="2.5"/><animateMotion dur="15s" begin="-7.5s" repeatCount="indefinite" path="M820,229 L1090,229 C1120,229 1130,268 1140,308"/></g>
+<g class="s"><rect x="1031" y="220" width="18" height="18" rx="3" fill="#1d2a4f" stroke="#ff9a2a" stroke-width="2.5"/></g>
+<path d="M820,52.0 L827,60.0 L834,58.0 L841,57.3 L848,57.6 L855,49.0 L862,42.3 L869,46.1 L876,48.4 L883,49.2 L890,57.7 L897,62.6 L904,56.7 L911,53.3 L918,52.1 L925,44.3 L932,41.6 L939,49.4 L946,53.3 L953,54.4 L960,60.8 L967,61.2 L974,52.0 L981,48.1 L988,47.9 L995,43.1 L1002,44.9 L1009,55.0 L1016,58.1 L1023,57.0 L1030,60.0 L1037,56.4 L1044,46.1 L1051,44.4 L1058,47.2 L1065,45.8 L1072,50.6 L1079,60.3 L1086,60.1 L1093,55.7 L1100,55.9 L1107,38.0 L1114,22.0 L1121,30.0 L1128,44.0 L1135,50.8 L1142,56.0 L1149,62.9 L1156,58.3 L1163,51.3 L1170,50.6 L1177,46.1 L1184,41.3 L1191,48.0 L1198,55.4 L1205,55.5 L1212,58.8 L1219,61.5 L1226,53.2 L1233,45.9 L1240,47.0" fill="none" stroke="#7fe0d0" stroke-width="1.4" opacity="0.6"/>
+<circle cx="1114" cy="22" r="10" fill="none" stroke="#ffb547" stroke-width="1.5" class="pulse"/>
+<g class="m"><circle r="3.5" fill="#f4efe6"/><animateMotion dur="8s" repeatCount="indefinite" begin="-0.00s" path="M820,52.0 L827,60.0 L834,58.0 L841,57.3 L848,57.6 L855,49.0 L862,42.3 L869,46.1 L876,48.4 L883,49.2 L890,57.7 L897,62.6 L904,56.7 L911,53.3 L918,52.1 L925,44.3 L932,41.6 L939,49.4 L946,53.3 L953,54.4 L960,60.8 L967,61.2 L974,52.0 L981,48.1 L988,47.9 L995,43.1 L1002,44.9 L1009,55.0 L1016,58.1 L1023,57.0 L1030,60.0 L1037,56.4 L1044,46.1 L1051,44.4 L1058,47.2 L1065,45.8 L1072,50.6 L1079,60.3 L1086,60.1 L1093,55.7 L1100,55.9 L1107,38.0 L1114,22.0 L1121,30.0 L1128,44.0 L1135,50.8 L1142,56.0 L1149,62.9 L1156,58.3 L1163,51.3 L1170,50.6 L1177,46.1 L1184,41.3 L1191,48.0 L1198,55.4 L1205,55.5 L1212,58.8 L1219,61.5 L1226,53.2 L1233,45.9 L1240,47.0"/></g><g class="s" transform="translate(960,52)"><circle r="3.5" fill="#f4efe6"/></g>
+<text x="1242" y="92" text-anchor="end" class="tag" style="font-size:10px;letter-spacing:1px;fill:#9a93b5">VIBRATION</text>
+</svg>

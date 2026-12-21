@@ -1,10 +1,28 @@
+<p align="center"><img src="assets/banner.svg" alt="awesome-industrial-ai: Open AI tools for factories, process plants and machines. Parts ride a conveyor past an inspection camera, a defective part is diverted, and a vibration trace shows a spike." width="100%"></p>
+
 # Awesome Industrial AI
 
-A curated list of open tools, models, datasets, benchmarks and papers for applying AI on factory floors, in process plants and to industrial equipment.
+**A curated list of open tools, models, datasets, benchmarks and papers for applying AI on factory floors, in process plants and to industrial equipment.**
+
+[![Links](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml)
+
+[Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-industrial-ai/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
+
+**Part of the Darg Labs physical-AI corpus.** The other six lists: [Robot foundation models](https://github.com/darg-labs/awesome-robot-foundation-models) · [Robot learning environments](https://github.com/darg-labs/awesome-robot-learning-environments) · [Robot safety](https://github.com/darg-labs/awesome-robot-safety) · [Spatial agent simulation](https://github.com/darg-labs/awesome-spatial-agent-simulation) · [Edge robot perception](https://github.com/darg-labs/awesome-edge-robot-perception) · [Warehouse simulation](https://github.com/darg-labs/awesome-warehouse-simulation).
 
 Industrial AI covers a wide range of problems that share a few traits: data arrives from sensors, cameras and controllers rather than from users, labelled failures are rare, and mistakes cost scrap, downtime or safety. **Visual inspection** models learn what a good part looks like and flag anything that differs. **Predictive maintenance** and prognostics turn vibration, current and process signals into fault diagnoses and remaining-useful-life estimates, and **time-series foundation models** now offer zero-shot forecasting for plant signals. **Process control** couples models with optimisers and reinforcement learning, which needs simulators and benchmark environments to be tested safely. None of this works without **industrial connectivity** (OPC UA, MQTT and Sparkplug, PLC protocols), **digital twins and plant simulation**, and **scheduling** solvers for the shop floor. This list collects open projects in each of these areas, plus datasets, benchmarks, early open work on language models and agents for industrial operations, and the papers behind them.
 
 Entries are ordered alphabetically within each section. Licences are noted where they restrict commercial use or are not OSI-approved, and many industrial datasets are non-commercial or need registration, which is stated in the entry. Entries marked "(maintained by the list authors)" are disclosed in [Disclosure](#disclosure).
+
+**Legend.** Notes in brackets at the end of an entry:
+
+| Note | Meaning |
+|---|---|
+| *(maintained by the list authors)* | A Darg Labs project or list; see [Disclosure](#disclosure). |
+| *non-commercial* | The code, weights or data may not be used commercially. Check the terms before use. |
+| *no licence file* | The repository has no licence file, so reuse rights are unclear; ask the authors. |
+| *GPL, LGPL, MPL, EPL* | Copyleft licences: changes, or in the GPL's case derived works, must be shared under the same licence. |
+| *registration, gated* | The download needs an account or acceptance of terms. |
 
 ## Contents
 
@@ -25,6 +43,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Visual inspection and anomaly detection
 
+*Models and libraries that learn what a good part looks like and flag defects.*
+
 - [AdaCLIP](https://github.com/caoyunkang/AdaCLIP) - Zero-shot anomaly detection that adapts CLIP with hybrid learnable prompts trained on auxiliary industrial and medical data.
 - [Anomalib](https://github.com/open-edge-platform/anomalib) - Library of visual anomaly detection algorithms, including PatchCore, PaDiM and EfficientAD, with training, benchmarking and OpenVINO export for deployment.
 - [AnomalyCLIP](https://github.com/zqhang/AnomalyCLIP) - Object-agnostic prompt learning on CLIP for zero-shot anomaly detection and segmentation on industrial and medical images.
@@ -38,6 +58,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Inspection datasets
 
+*Image datasets of industrial parts and surfaces with defect annotations.*
+
 - [KolektorSDD2](https://www.vicos.si/resources/kolektorsdd2/) - Surface-defect dataset of more than 3,000 images of production items with pixel-level defect annotations (CC BY-NC-SA 4.0, non-commercial).
 - [MPDD](https://github.com/stepanje/MPDD) - Metal Parts Defect Detection dataset of six kinds of metal parts photographed under varying conditions, with pixel-level annotations (CC BY-NC-SA 4.0, non-commercial).
 - [MVTec 3D-AD](https://www.mvtec.com/company/research/datasets/mvtec-3d-ad) - High-resolution 3D scans with RGB images of ten object categories for unsupervised 3D anomaly detection (CC BY-NC-SA 4.0, non-commercial).
@@ -50,6 +72,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Predictive maintenance and time-series anomaly detection
 
+*Libraries for fault diagnosis, remaining-useful-life estimation and anomaly detection on sensor signals.*
+
 - [DeepOD](https://github.com/xuhongzuo/DeepOD) - PyTorch library of deep-learning outlier detection models for tabular and time-series data.
 - [ProgPy](https://github.com/nasa/progpy) - NASA framework for prognostics with physics-based and data-driven degradation models, state estimation and remaining-useful-life prediction (NASA Open Source Agreement).
 - [PyOD](https://github.com/yzhao062/pyod) - Python library of outlier and anomaly detection algorithms behind a common scikit-learn style interface.
@@ -59,6 +83,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [tsfresh](https://github.com/blue-yonder/tsfresh) - Automatic extraction and statistical selection of time-series features, often applied to sensor data for condition monitoring.
 
 ## Condition-monitoring and prognostics datasets
+
+*Fault and run-to-failure datasets from bearings, engines and other equipment.*
 
 - [AI4I 2020 Predictive Maintenance Dataset](https://archive.ics.uci.edu/dataset/601/ai4i+2020+predictive+maintenance+dataset) - Synthetic dataset of 10,000 milling-machine records with process readings and five failure modes (CC BY 4.0).
 - [C-MAPSS](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data) - NASA simulated run-to-failure data for turbofan engines, a standard benchmark for remaining-useful-life estimation (licence not specified).
@@ -73,6 +99,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [SKAB](https://github.com/waico/SKAB) - Skoltech Anomaly Benchmark of labelled multivariate sensor data from a water-circulation test rig, with evaluation code (GPL-3.0).
 
 ## Time-series foundation models and forecasting
+
+*Pre-trained forecasting models and libraries for plant and sensor time series.*
 
 - [AutoGluon](https://github.com/autogluon/autogluon) - AutoML library whose time-series module ensembles statistical, deep-learning and pretrained forecasting models, including Chronos.
 - [Chronos](https://github.com/amazon-science/chronos-forecasting) - Pretrained time-series forecasting models from Amazon, including Chronos-Bolt and Chronos-2, with code and weights under Apache-2.0.
@@ -90,6 +118,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Process control and optimisation
 
+*Control toolboxes, optimisers, process simulators and reinforcement-learning environments for running plants and buildings.*
+
 - [acados](https://github.com/acados/acados) - Solvers for nonlinear optimal control and model predictive control designed for embedded use.
 - [BOPTEST](https://github.com/ibpsa/project1-boptest) - Building Optimization Performance Test framework of containerised building emulators and key performance indicators for benchmarking HVAC control.
 - [CasADi](https://github.com/casadi/casadi) - Symbolic framework for numerical optimisation with automatic differentiation, widely used to build model predictive controllers (LGPL-3.0).
@@ -105,6 +135,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [Tennessee Eastman process code](https://github.com/camaramm/tennessee-eastman-profBraatz) - Fortran code for open- and closed-loop simulation of the Tennessee Eastman process, with the training and test data files widely used in fault-detection research.
 
 ## Industrial connectivity and data plumbing
+
+*Protocol stacks, brokers and platforms that move data between machines and AI systems.*
 
 - [Apache PLC4X](https://github.com/apache/plc4x) - Libraries in several languages for reading and writing PLC data over protocols such as Siemens S7, Modbus, OPC UA, Beckhoff ADS and EtherNet/IP.
 - [Apache StreamPipes](https://github.com/apache/streampipes) - Self-service platform for connecting, processing and exploring industrial IoT data streams.
@@ -131,11 +163,15 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## ROS-Industrial and robot integration
 
+*ROS 2 drivers and control frameworks for industrial robots.*
+
 - [ros2_canopen](https://github.com/ros-industrial/ros2_canopen) - ROS-Industrial CANopen driver framework for ROS 2, including CiA 402 motor drives and ros2_control integration.
 - [ros2_control](https://github.com/ros-controls/ros2_control) - Hardware abstraction and controller management framework for ROS 2.
 - [Universal Robots ROS 2 Driver](https://github.com/UniversalRobots/Universal_Robots_ROS2_Driver) - ROS 2 driver for Universal Robots CB3 and e-Series arms.
 
 ## Digital twins and plant simulation
+
+*Modelling, co-simulation and asset-description tools for virtual copies of plants and equipment.*
 
 - [DWSIM](https://github.com/DanWBR/dwsim11) - Chemical process simulator for modelling, simulating and optimising steady-state and dynamic process flowsheets (GPL-3.0).
 - [Eclipse AASX Package Explorer](https://github.com/eclipse-aaspe/package-explorer) - Viewer and editor for Asset Administration Shell packages (AASX), the Industry 4.0 digital-twin format.
@@ -152,6 +188,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Manufacturing scheduling and planning
 
+*Solvers, environments and instance libraries for shop-floor scheduling.*
+
 - [FJSP-DRL](https://github.com/songwenas12/fjsp-drl) - Code for flexible job-shop scheduling with graph neural networks and deep reinforcement learning.
 - [Graph-JSP-Env](https://github.com/Alexander-Nasuta/graph-jsp-env) - Gymnasium environment for the job-shop problem based on the disjunctive-graph representation.
 - [Job Shop Lib](https://github.com/Pabloo22/job_shop_lib) - Python library for creating, solving and visualising job-shop problems with dispatching rules, simulated annealing, CP-SAT and graph-based reinforcement-learning environments.
@@ -166,6 +204,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Language models and agents for industrial operations
 
+*Early open work on language models and agents for operating and maintaining industrial systems.*
+
 - [Agents4PLC](https://github.com/Luoji-zju/Agents4PLC_release) - Benchmark of natural-language PLC tasks with formal specifications and reference IEC 61131-3 Structured Text, released with the Agents4PLC paper; the full agent framework is not published.
 - [AnomalyGPT](https://github.com/CASIA-LMC-Lab/AnomalyGPT) - Large vision-language model that detects and localises industrial anomalies and answers questions about them (CC BY-NC-SA 4.0, non-commercial).
 - [AssetOpsBench](https://github.com/ibm-foundation/AssetOpsBench) - Benchmark and framework for building and evaluating AI agents on industrial asset operations and maintenance tasks, with MCP tool servers and scenarios.
@@ -177,6 +217,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Benchmarks
 
+*Benchmark suites for comparing anomaly detection and forecasting methods.*
+
 - [ADBench](https://github.com/Minqi824/ADBench) - Benchmark of anomaly detection algorithms on tabular datasets under different levels of supervision and types of anomaly.
 - [fev](https://github.com/autogluon/fev) - Library for defining and running reproducible time-series forecasting benchmarks.
 - [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval) - Forecasting benchmark spanning many domains, frequencies and horizons, with a public leaderboard for time-series foundation models.
@@ -185,6 +227,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [TSB-AD](https://github.com/thedatumorg/TSB-AD) - Time-series anomaly detection benchmark with curated univariate and multivariate datasets, algorithm implementations and evaluation measures.
 
 ## Papers
+
+*Papers behind the main methods, tools and benchmarks on this list.*
 
 - [A decoder-only foundation model for time-series forecasting](https://arxiv.org/abs/2310.10688) - Paper introducing TimesFM, a patched decoder-only model pretrained on a large time-series corpus.
 - [Anomalib: A Deep Learning Library for Anomaly Detection](https://arxiv.org/abs/2202.08341) - Paper describing the design of the Anomalib library and its benchmarks of visual anomaly detection models.
@@ -204,6 +248,8 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Related lists
 
+*Other curated lists that overlap with this one.*
+
 - [Anomaly Detection Resources](https://github.com/yzhao062/anomaly-detection-resources) - Books, papers, videos and toolboxes on anomaly detection in general.
 - [Awesome Digital Twins](https://github.com/edt-community/awesome-digital-twins) - Definitions, software, books, lectures and papers on digital twins.
 - [Awesome Industrial Anomaly Detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) - Papers and datasets for industrial image anomaly and defect detection.
@@ -217,12 +263,16 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Disclosure
 
-Entries marked "(maintained by the list authors)" are maintained by Darg Labs, which also maintains this list. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. The only entry marked "(maintained by the list authors)" is the sibling list Awesome Warehouse Simulation, under Related lists. No Darg Labs software project meets this list's inclusion criteria at present, so none is listed. Entries by the list authors are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
-Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first.
+Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first. To suggest an entry without a pull request, use the [New entry form](https://github.com/darg-labs/awesome-industrial-ai/issues/new?template=new-entry.yml). Review and curation tasks that need no code are labelled [good first issue](https://github.com/darg-labs/awesome-industrial-ai/issues?q=is%3Aopen+label%3A%22good+first+issue%22) and are on the [Darg Labs roadmap](https://github.com/orgs/darg-labs/projects/1). Questions and ideas are welcome in [Darg Labs Discussions](https://github.com/orgs/darg-labs/discussions), where the [track threads](https://github.com/orgs/darg-labs/discussions/9) group contributor paths by topic.
 
 ## License
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this list under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/). Linked projects keep their own licences.
+
+---
+
+<sub>A Darg Labs list · Scotland, UK · <a href="https://github.com/darg-labs">github.com/darg-labs</a> · part of the Darg Labs physical-AI corpus</sub>
