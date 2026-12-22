@@ -223,6 +223,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [urdf-usd-converter](https://github.com/newton-physics/urdf-usd-converter) - Converter from URDF robot descriptions to OpenUSD assets, from the Newton physics project.
 - [urdf2mjcf](https://github.com/kscalelabs/urdf2mjcf) - Python tool that converts URDF robot descriptions to MJCF for MuJoCo.
 - [urdfdom](https://github.com/ros/urdfdom) - C++ URDF parser with the `check_urdf` and `urdf_to_graphviz` command-line tools for validating and inspecting robot descriptions.
+- [worldir](https://github.com/darg-labs/worldir) - Command-line compiler that reads STEP assemblies into a typed engineering IR of parts, holes and shafts, fits and fastener stacks, and derives screw-by-screw assembly operations and robot-cell requirements, with a read-only MCP server for agents (maintained by the list authors).
 - [xacro](https://github.com/ros/xacro) - XML macro language and processor for writing shorter, parameterised URDF files.
 
 ## Robot cell simulation and virtual commissioning
@@ -317,6 +318,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 - [BehaviorTree.CPP](https://github.com/BehaviorTree/BehaviorTree.CPP) - C++ library for behaviour trees defined in XML, with asynchronous actions, logging and a companion ROS 2 integration package.
 - [FlexBE](https://github.com/FlexBE/flexbe_behavior_engine) - Behaviour engine for hierarchical state machines in ROS 2, with a graphical editor and operator supervision at run time.
+- [graith](https://github.com/darg-labs/graith) - Bundle format and command-line tool that packages a robot skill's policy with its haud safety rules, its evaluation receipts and an Agent Skills SKILL.md, pins every file by hash, and re-runs the evaluations to check them against the receipts (maintained by the list authors).
 - [MoveIt Task Constructor](https://github.com/moveit/moveit_task_constructor) - Framework for composing manipulation tasks such as pick and place from planning stages that are solved together.
 - [PlanSys2](https://github.com/PlanSys2/ros2_planning_system) - PDDL-based task-planning system for ROS 2 that executes plans as behaviour trees.
 - [py_trees](https://github.com/splintered-reality/py_trees) - Python implementation of behaviour trees, with ROS 2 integration in the companion py_trees_ros package.
@@ -345,6 +347,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [BASIL](https://github.com/elisa-tech/BASIL) - ELISA project tool for tracing software specifications to work items such as requirements, tests and justifications, with a web interface and REST API (GPL-2.0).
 - [Doorstop](https://github.com/doorstop-dev/doorstop) - Requirements management tool that stores items as text files in version control and checks the links between documents (LGPL-3.0).
 - [Eclipse Capella](https://github.com/eclipse-capella/capella) - Model-based systems engineering workbench implementing the Arcadia method for architecture, functional analysis and requirement allocation (EPL-2.0).
+- [ettle](https://github.com/darg-labs/ettle) - Command-line tool for robotics project and system integration that keeps the requirements, hazards, calibrations, test evidence and release gates of a programme's projects and subsystems as typed records in git, checks YAML gates against them, and lets coding agents propose records through an MCP server for a person to approve (maintained by the list authors).
 - [LOBSTER](https://github.com/bmw-software-engineering/lobster) - BMW tool that produces traceability and requirements-coverage reports linking requirements, code and tests (AGPL-3.0).
 - [OpenFastTrace](https://github.com/itsallcode/openfasttrace) - Requirements tracing suite that follows specification items through documents, code and tests and reports coverage gaps (GPL-3.0).
 - [Sphinx-Needs](https://github.com/useblocks/sphinx-needs) - Sphinx extension for writing requirements, specifications and test cases as linked objects in documentation, with filters, tables and graphs.
@@ -447,7 +450,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 
 ## Disclosure
 
-Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [WareMax](https://github.com/darg-labs/waremax), under Logistics and intralogistics, [haud](https://github.com/darg-labs/haud), under Hazard analysis and functional safety, and the sibling lists Awesome Robot Safety and Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [worldir](https://github.com/darg-labs/worldir), under Robot description, CAD and asset interchange, [WareMax](https://github.com/darg-labs/waremax), under Logistics and intralogistics, [graith](https://github.com/darg-labs/graith), under Robot skills, behaviours and agents, [ettle](https://github.com/darg-labs/ettle), under Requirements and traceability, [haud](https://github.com/darg-labs/haud), under Hazard analysis and functional safety, and the sibling lists Awesome Robot Safety and Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
