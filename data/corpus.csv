@@ -219,7 +219,7 @@ Hazard analysis and functional safety,NASA System Safety Handbook,https://ntrs.n
 Hazard analysis and functional safety,PASTA,https://github.com/kieler/pasta,kieler/pasta,39,EPL-2.0,2026-09-01T08:25:15Z,false,"VS Code extension for STPA-based risk analyses with interactive diagrams and integrations for fault trees, safe-by-construction behavior model generation, and verification."
 Hazard analysis and functional safety,RAMSTK,https://github.com/ReliaQualAssociates/ramstk,ReliaQualAssociates/ramstk,58,BSD-3-Clause,2026-10-26T10:02:51Z,false,"Reliability, Availability, Maintainability, Safety (RAMS) analysis program."
 Hazard analysis and functional safety,SISTEMA,https://www.dguv.de/ifa/praxishilfen/practical-solutions-machine-safety/software-sistema/index.jsp,,,,,,
-Hazard analysis and functional safety,STPA Handbook,http://psas.scripts.mit.edu/home/get_file.php?name=STPA_handbook.pdf,,,,,,
+Hazard analysis and functional safety,STPA Handbook,https://psas.mit.edu/get_file.php?name=STPA_handbook.pdf,,,,,,
 Hazard analysis and functional safety,STPA Viewpoint for Capella,https://github.com/labs4capella/stpa-capella,labs4capella/stpa-capella,31,EPL-2.0,2026-09-21T07:53:53Z,false,STPA Viewpoint for Capella
 Robot software testing and CI,action-ros-ci,https://github.com/ros-tooling/action-ros-ci,ros-tooling/action-ros-ci,180,Apache-2.0,2026-12-14T08:19:14Z,false,Github Action to build and test ROS 2 packages using colcon
 Robot software testing and CI,industrial_ci,https://github.com/ros-industrial/industrial_ci,ros-industrial/industrial_ci,302,Apache-2.0,2026-06-01T09:37:06Z,false,Easy continuous integration repository for ROS repositories

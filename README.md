@@ -365,7 +365,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [PASTA](https://github.com/kieler/pasta) - VS Code extension with a textual language for STPA that generates control-structure diagrams, fault trees and LTL formulas from unsafe control actions (EPL-2.0).
 - [RAMSTK](https://github.com/ReliaQualAssociates/ramstk) - Reliability, availability, maintainability and safety toolkit with modules for hazard analysis, FMEA and FMECA, and reliability prediction.
 - [SISTEMA](https://www.dguv.de/ifa/praxishilfen/practical-solutions-machine-safety/software-sistema/index.jsp) - IFA software for evaluating the performance level of machine safety functions under ISO 13849-1 (free of charge, not open source).
-- [STPA Handbook](http://psas.scripts.mit.edu/home/get_file.php?name=STPA_handbook.pdf) - Free handbook from the MIT Partnership for Systems Approaches to Safety and Security on carrying out STPA, a system-theoretic hazard analysis method.
+- [STPA Handbook](https://psas.mit.edu/get_file.php?name=STPA_handbook.pdf) - Free handbook from the MIT Partnership for Systems Approaches to Safety and Security on carrying out STPA, a system-theoretic hazard analysis method.
 - [STPA Viewpoint for Capella](https://github.com/labs4capella/stpa-capella) - Experimental add-on for carrying out STPA analyses in a model-based way, standalone or with Capella architecture models (EPL-2.0).
 
 ## Robot software testing and CI
