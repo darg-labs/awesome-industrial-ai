@@ -4,7 +4,7 @@
 
 **A curated list of open tools, models, datasets, benchmarks and papers for applying AI on factory floors, in process plants, in robot cells and to industrial equipment.**
 
-[![Links](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml)
 
 [Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-industrial-ai/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
 
