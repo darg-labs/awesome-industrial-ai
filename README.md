@@ -6,7 +6,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-industrial-ai/actions/workflows/links.yml)
 
-[Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-industrial-ai/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
+[Start here](#start-here) · [Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-industrial-ai/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
 
 **Part of the Darg Labs physical-AI corpus.** The other six lists: [Robot foundation models](https://github.com/darg-labs/awesome-robot-foundation-models) · [Robot learning environments](https://github.com/darg-labs/awesome-robot-learning-environments) · [Robot safety](https://github.com/darg-labs/awesome-robot-safety) · [Spatial agent simulation](https://github.com/darg-labs/awesome-spatial-agent-simulation) · [Edge robot perception](https://github.com/darg-labs/awesome-edge-robot-perception) · [Warehouse simulation](https://github.com/darg-labs/awesome-warehouse-simulation).
 
@@ -24,8 +24,18 @@ Entries are ordered alphabetically within each section. Licences are noted where
 | *GPL, LGPL, MPL, EPL* | Copyleft licences: changes, or in the GPL's case derived works, must be shared under the same licence. |
 | *registration, gated* | The download needs an account or acceptance of terms. |
 
+## Start here
+
+1. Explore [ros2_control](https://github.com/ros-controls/ros2_control) and [MoveIt 2](https://github.com/moveit/moveit2) to distinguish robot control from motion planning.
+2. Use [asyncua](https://github.com/FreeOpcUa/opcua-asyncio) to examine how an OPC UA client can read data from a cell.
+3. Compare [Anomalib](https://github.com/open-edge-platform/anomalib) with the annotated images in [MVTec AD](https://www.mvtec.com/company/research/datasets/mvtec-ad) to understand visual anomaly evaluation, noting the dataset’s non-commercial terms.
+4. Pair [sktime](https://github.com/sktime/sktime) with the simulated engine data in [C-MAPSS](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data) to explore time-series prognostics.
+5. Examine [OR-Tools](https://github.com/google/or-tools) to see how scheduling constraints can be expressed in a job-shop model.
+6. Read the [STPA Handbook](https://psas.mit.edu/get_file.php?name=STPA_handbook.pdf) to understand how hazard analysis considers unsafe control actions.
+
 ## Contents
 
+- [Start here](#start-here)
 - [Visual inspection and anomaly detection](#visual-inspection-and-anomaly-detection)
 - [Inspection datasets](#inspection-datasets)
 - [Predictive maintenance and time-series anomaly detection](#predictive-maintenance-and-time-series-anomaly-detection)
