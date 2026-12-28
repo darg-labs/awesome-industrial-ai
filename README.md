@@ -439,7 +439,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [Awesome Digital Twins](https://github.com/edt-community/awesome-digital-twins) - Definitions, software, books, lectures and papers on digital twins.
 - [Awesome Industrial Anomaly Detection](https://github.com/M-3LAB/awesome-industrial-anomaly-detection) - Papers and datasets for industrial image anomaly and defect detection.
 - [Awesome Industrial Control System Security](https://github.com/hslatman/awesome-industrial-control-system-security) - Resources on the security of industrial control systems.
-- [Awesome Industrial Datasets](https://github.com/jonathanwvd/awesome-industrial-datasets) - Collection of public datasets from industrial domains.
+- [Awesome Industrial Datasets](https://github.com/jonathanwvd/awesome-industrial-datasets) - Collection of public datasets from industrial domains (collection: CC BY-NC 4.0; individual dataset terms vary).
 - [Awesome Industrial Protocols](https://github.com/Orange-Cyberdefense/awesome-industrial-protocols) - Security-oriented resources on industrial network protocols.
 - [Awesome MQTT](https://github.com/awesome-mqtt/awesome-mqtt) - MQTT brokers, clients, tools and other resources.
 - [Awesome Robot Descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) - URDF and MJCF descriptions of robot arms, grippers, mobile robots and humanoids, with their licences.
