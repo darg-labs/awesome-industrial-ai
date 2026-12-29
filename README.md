@@ -239,6 +239,7 @@ Entries are ordered alphabetically within each section. Licences are noted where
 - [mujoco_ros2_control](https://github.com/ros-controls/mujoco_ros2_control) - ros2_control hardware interface and sensor plugins for running ROS 2 controllers against a MuJoCo simulation.
 - [Open Industry Project](https://github.com/Open-Industry-Project/Open-Industry-Project) - 3D simulator for warehouses and manufacturing lines whose conveyors, sensors and motors are wired to a built-in or external PLC to test control programs.
 - [OpenPLC Editor](https://github.com/Autonomy-Logic/openplc-editor) - IDE for writing and debugging IEC 61131-3 programs, such as ladder logic and structured text, for the OpenPLC Runtime (GPL-3.0).
+- [RuSTy](https://github.com/PLC-lang/rusty) - Structured Text compiler written in Rust that uses LLVM to generate native code (LGPL-3.0).
 
 ## Digital twins and plant simulation
 
